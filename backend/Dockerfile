@@ -1,11 +1,13 @@
 FROM oven/bun:alpine
 
-COPY ./src ./src
+
+WORKDIR /app
 
 COPY package*.json ./
-
 RUN bun install
 
-EXPOSE 5000
+COPY ./src ./src
+
+RUN bun install
 
 CMD ["bun", "src/server.js"]
