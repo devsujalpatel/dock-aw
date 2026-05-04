@@ -1,6 +1,6 @@
 {
   "name": "backend",
-  "module": "server.js",
+  "module": "src/server.js",
   "dependencies": {
     "express": "^5.2.1",
     "socket.io": "^4.8.3",
@@ -13,8 +13,8 @@
   },
   "private": true,
   "scripts": {
-    "dev": "bun --watch server.js",
-    "start": "bun server.js"
+    "dev": "bun --watch src/server.js",
+    "start": "bun src/server.js"
   },
   "type": "module"
 }
