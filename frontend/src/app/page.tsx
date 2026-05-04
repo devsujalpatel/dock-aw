@@ -25,7 +25,7 @@ export default function Home() {
   useEffect(() => {
     if (username) {
       const provider = new SocketIOProvider(
-        "http://localhost:5000",
+        process.env.NEXT_SERVER_URL || "http://localhost:5000",
         "monaco",
         yDoc,
         { autoConnect: true },
